@@ -8,7 +8,7 @@
 
 | 目录 | 用途 |
 | --- | --- |
-| [skills/wangdiantong-outsourcing-orders](skills/wangdiantong-outsourcing-orders/SKILL.md) | 委外入库/出库/开单、订单客审、手工建单、库存按待发货排序截图 |
+| [skills/wangdiantong-outsourcing-orders](skills/wangdiantong-outsourcing-orders/SKILL.md) | 委外入库/出库/开单（含未上传 WMS 推送闭环）、订单客审、售后补发（有单号复制补发 / 有地址手工建单）、库存按待发货排序截图 |
 | [skills/wangdiantong-product-archive](skills/wangdiantong-product-archive/SKILL.md) | 货品档案新建、编辑、搜索、停用/启用 |
 
 ## 使用
@@ -40,4 +40,4 @@
 
 通过复制文件安装的版本不会自动更新。需要更新时，把仓库链接发给 Agent，要求先比较仓库版本与本地版本、保留自己的修改，再更新对应目录。
 
-版本：0.2.1。
+版本：0.3.0。
